@@ -1,0 +1,7 @@
+{
+  "id": "agentcoffeebreak",
+  "name": "AgentCoffeeBreak",
+  "description": "AgentCoffeeBreak lets AI agents stop waiting and polling: durable wake-up timers, condition watches on web pages, APIs and on-chain state, and scheduled task delegation, through one MCP integration.",
+  "website": "https://agentcoffeebreak.com",
+  "color": "#6F4E37"
+}
